@@ -1,0 +1,8 @@
+{
+  "name": "Remix RC Game Zone Hybrid Billing",
+  "description": "Sistem billing rental PlayStation \u0026 PC hybrid cloud-LAN dengan Local Bridge, sinkronisasi otomatis, dan ketahanan offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
